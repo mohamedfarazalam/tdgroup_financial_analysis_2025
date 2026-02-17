@@ -1,0 +1,35 @@
+# TD Bank Group Data Science Analysis
+# Python Dependencies
+
+# Core Data Science Libraries
+pandas>=1.5.0
+numpy>=1.23.0
+
+# Visualization
+matplotlib>=3.6.0
+seaborn>=0.12.0
+
+# Statistical Analysis
+scipy>=1.9.0
+statsmodels>=0.14.0
+
+# Machine Learning
+scikit-learn>=1.2.0
+
+# Deep Learning (Optional)
+# tensorflow>=2.12.0
+# keras>=2.12.0
+
+# Jupyter Support
+jupyter>=1.0.0
+notebook>=6.5.0
+ipykernel>=6.20.0
+
+# Additional Utilities
+openpyxl>=3.0.0  # For Excel file handling
+xlrd>=2.0.0      # For reading older Excel files
+
+# Development Tools (Optional)
+# black>=23.0.0           # Code formatting
+# flake8>=6.0.0           # Code linting
+# pytest>=7.0.0           # Unit testing

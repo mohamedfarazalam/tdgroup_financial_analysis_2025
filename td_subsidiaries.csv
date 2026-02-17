@@ -1,0 +1,58 @@
+Subsidiary_Name,Location,Country,Region,Carrying_Value_CAD_Millions,Ownership_Structure
+Meloche Monnex Inc.,"Montreal, Québec",Canada,North America,3202.0,Parent
+Security National Insurance Company,"Montreal, Québec",Canada,North America,,Subsidiary of Meloche Monnex
+Primmum Insurance Company,"Toronto, Ontario",Canada,North America,,Subsidiary of Meloche Monnex
+TD Direct Insurance Inc.,"Toronto, Ontario",Canada,North America,,Subsidiary of Meloche Monnex
+TD General Insurance Company,"Toronto, Ontario",Canada,North America,,Subsidiary of Meloche Monnex
+TD Home and Auto Insurance Company,"Toronto, Ontario",Canada,North America,,Subsidiary of Meloche Monnex
+TD Wealth Holdings Canada Limited,"Toronto, Ontario",Canada,North America,12683.0,Parent
+TD Asset Management Inc.,"Toronto, Ontario",Canada,North America,,Subsidiary of TD Wealth Holdings
+GMI Servicing Inc.,"Winnipeg, Manitoba",Canada,North America,,Subsidiary of TD Wealth Holdings
+TD Waterhouse Private Investment Counsel Inc.,"Toronto, Ontario",Canada,North America,,Subsidiary of TD Wealth Holdings
+TD Waterhouse Canada Inc.,"Toronto, Ontario",Canada,North America,,Subsidiary of TD Wealth Holdings
+TD Auto Finance (Canada) Inc.,"Toronto, Ontario",Canada,North America,4542.0,Parent
+TD Group US Holdings LLC,"Wilmington, Delaware",United States,North America,75699.0,Parent
+"Toronto Dominion Holdings (U.S.A.), Inc.","New York, New York",United States,North America,,Subsidiary of TD Group US Holdings
+Cowen Inc.,"New York, New York",United States,North America,,Subsidiary of TD Group US Holdings
+Cowen Structured Holdings LLC,"New York, New York",United States,North America,,Subsidiary of Cowen Inc.
+Cowen Structured Holdings Inc.,"New York, New York",United States,North America,,Subsidiary of Cowen Inc.
+TD Arranged Services LLC,"New York, New York",United States,North America,,Subsidiary of Cowen Inc.
+"RCG LV Pearl, LLC","New York, New York",United States,North America,,Subsidiary of Cowen Inc.
+Cowen Financial Products LLC,"New York, New York",United States,North America,,Subsidiary of Cowen Inc.
+"Cowen Holdings, Inc.","New York, New York",United States,North America,,Subsidiary of Cowen Inc.
+Cowen CV Acquisition LLC,"New York, New York",United States,North America,,Subsidiary of Cowen Inc.
+Cowen Execution Holdco LLC,"New York, New York",United States,North America,,Subsidiary of Cowen Inc.
+Westminster Research Associates LLC,"New York, New York",United States,North America,,Subsidiary of Cowen Inc.
+RCG Insurance Company,"New York, New York",United States,North America,,Subsidiary of Cowen Inc.
+TD Prime Services LLC,"New York, New York",United States,North America,,Subsidiary of TD Group US Holdings
+TD Financial Products LLC,"Chicago, Illinois",United States,North America,,Subsidiary of TD Group US Holdings
+TD Securities (USA) LLC,"New York, New York",United States,North America,,Subsidiary of TD Group US Holdings
+Toronto Dominion (Texas) LLC,"New York, New York",United States,North America,,Subsidiary of TD Group US Holdings
+Toronto Dominion (New York) LLC,"New York, New York",United States,North America,,Subsidiary of TD Group US Holdings
+Toronto Dominion Investments LLC,"New York, New York",United States,North America,,Subsidiary of TD Group US Holdings
+TD Bank US Holding Company,"Cherry Hill, New Jersey",United States,North America,,Subsidiary of TD Group US Holdings
+"Epoch Investment Partners, Inc.","New York, New York",United States,North America,,Subsidiary of TD Bank US Holding
+"TD Bank USA, National Association","Cherry Hill, New Jersey",United States,North America,,Subsidiary of TD Bank US Holding
+"TD Bank, National Association","Cherry Hill, New Jersey",United States,North America,,Subsidiary of TD Bank US Holding
+"TD Equipment Finance, Inc.","Mt. Laurel, New Jersey",United States,North America,,Subsidiary of TD Bank US Holding
+TD Private Client Wealth LLC,"New York, New York",United States,North America,,Subsidiary of TD Bank US Holding
+TD Public Finance LLC,"New York, New York",United States,North America,,Subsidiary of TD Bank US Holding
+TD Wealth Management Services Inc.,"Mt. Laurel, New Jersey",United States,North America,,Subsidiary of TD Bank US Holding
+TD Investment Services Inc.,"Toronto, Ontario",Canada,North America,68.0,Parent
+TD Life Insurance Company,"Toronto, Ontario",Canada,North America,180.0,Parent
+TD Mortgage Corporation,"Toronto, Ontario",Canada,North America,14052.0,Parent
+TD Pacific Mortgage Corporation,"Vancouver, British Columbia",Canada,North America,,Subsidiary of TD Mortgage Corp
+The Canada Trust Company,"Toronto, Ontario",Canada,North America,,Subsidiary of TD Mortgage Corp
+TD Securities Inc.,"Toronto, Ontario",Canada,North America,3589.0,Parent
+TD Vermillion Holdings Limited,"Toronto, Ontario",Canada,North America,24279.0,Parent
+TD Reinsurance (Barbados) Inc.,"St. James, Barbados",Barbados,North America,,Subsidiary of TD Vermillion Holdings
+Ramius Enterprise Luxembourg Holdco S.à.r.l.,Luxembourg,Luxembourg,International,49.0,Parent
+Cowen Reinsurance S.A.,Luxembourg,Luxembourg,International,,Subsidiary of Ramius Enterprise
+TD Ireland Unlimited Company,Dublin,Ireland,International,2973.0,Parent
+TD Global Finance Unlimited Company,Dublin,Ireland,International,,Subsidiary of TD Ireland
+TD Securities (Japan) Co. Ltd.,Tokyo,Japan,International,12.0,Parent
+Toronto Dominion Australia Limited,Sydney,Australia,International,107.0,Parent
+TD Bank Europe Limited,London,England,International,1420.0,Parent
+Toronto Dominion International Pte. Ltd.,Singapore,Singapore,International,10701.0,Parent
+TD Execution Services Limited,London,England,International,,Subsidiary of TD International
+Toronto Dominion (South East Asia) Limited,Singapore,Singapore,International,1813.0,Parent
